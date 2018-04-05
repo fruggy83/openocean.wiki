@@ -10,4 +10,4 @@ Eltako       | FUD14  | A5-38 | 08 (command 0x02) | centralCommand | teach-in | 
 Eltako       | FSB14  | A5-3F | 7F | eltakoFSB | teach-in | rollershutter | to properly set percentage values, shuttime of rollershutter must be specified
 Thermokon    | SR04P  | A5-10 | 06 | roomOperatingPanel | Discovery | temperature, setpoint | 
 
-An excel file to create things and item can be found [here](/stuff/openhab2.xlsx)
+An excel file to create things and item can be found [here](stuff/openhab2.xlsx)
