@@ -12,5 +12,6 @@ Thermokon    | SR04P  | A5-10 | 06 | roomOperatingPanel | Discovery | temperatur
 
 An excel file to create things and item can be found [here](stuff/openhab2.xlsx)
 
-How to add an Enocean-thing (Actuator, Sensor, Wallswitch, etc.) via PaperUi:
+## How to add an Enocean-thing (Actuator, Sensor, Wallswitch, etc.) via PaperUi:
+
 ![](https://community-openhab-org.s3-eu-central-1.amazonaws.com/optimized/3X/e/c/ecd3cb7ffa9a86290c9e2eea5f79821b559ab66a_1_690x354.gif)
